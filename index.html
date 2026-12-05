@@ -8,9 +8,12 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- DEĞİŞİKLİK 4: Sayfanın üstünde görünür “İçeriğe geç” bağlantısı eklendi. -->
+  <a class="skip-link" href="#top">İçeriğe geç</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="wordmark" href="#top" aria-label="Lara Güneşgil ana sayfa">LG<span>.</span></a>
+      <!-- DEĞİŞİKLİK 6: Düşük kontrastlı dekoratif logo noktası kaldırıldı. -->
+      <a class="wordmark" href="#top" aria-label="Lara Güneşgil ana sayfa">LG</a>
       <nav aria-label="Ana menü">
         <a href="#hakkimda">Hakkımda</a>
         <a href="#calismalar">Çalışmalarım</a>
@@ -70,8 +73,9 @@
         </article>
         <article class="work-card card-peach">
           <span class="card-number">02</span>
-          <h3>Python’la küçük araçlar</h3>
-          <p>Basit hesaplamalar yapan programlar yazarak kod pratiği yaptım.</p>
+          <!-- DEĞİŞİKLİK 3: Kart, ödevin adıyla eşleşecek şekilde netleştirildi. -->
+          <h3>Python Hesaplayıcı</h3>
+          <p>Python ile küçük bir hesaplayıcı yaparak kod pratiği yaptım.</p>
         </article>
         <article class="work-card card-mint">
           <span class="card-number">03</span>
@@ -88,11 +92,13 @@
       </div>
       <div class="table-card">
         <table>
+          <!-- DEĞİŞİKLİK 5: Görünür tablo açıklaması ve sütun kapsamları eklendi. -->
+          <caption>Kodlama Okuryazarlığı dersi ödevleri</caption>
           <thead>
             <tr>
-              <th>Ödev</th>
-              <th>Konu</th>
-              <th>Dosya</th>
+              <th scope="col">Ödev</th>
+              <th scope="col">Konu</th>
+              <th scope="col">Dosya</th>
             </tr>
           </thead>
           <tbody>

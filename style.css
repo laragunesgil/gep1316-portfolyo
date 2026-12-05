@@ -46,6 +46,22 @@ textarea {
   font: inherit;
 }
 
+.skip-link {
+  display: table;
+  margin: 12px auto 0;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #30213F;
+  color: #FFF9F5;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.skip-link:hover {
+  text-decoration: underline;
+}
+
+/* DEĞİŞİKLİK 4: İçeriğe geç bağlantısı sayfanın başında görünür tutuldu. */
 .site-header {
   position: relative;
   z-index: 1;
@@ -75,9 +91,7 @@ textarea {
   text-decoration: none;
 }
 
-.wordmark span {
-  color: #d85a75;
-}
+/* DEĞİŞİKLİK 6: Logo tek renkli bırakıldı. */
 
 nav {
   display: flex;
@@ -124,6 +138,8 @@ nav a:hover {
 }
 
 .hero .eyebrow {
+  /* DEĞİŞİKLİK 1: Hero rozeti kontrastı 4,16:1’den 7,12:1’e yükseltildi. */
+  color: #8F234E;
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -354,6 +370,15 @@ nav a:hover {
   border-radius: 20px;
   background: var(--white);
   box-shadow: 0 10px 30px rgba(52, 30, 67, 0.06);
+}
+
+/* DEĞİŞİKLİK 5: Tablo açıklaması tabloyu görünür biçimde tanımlar. */
+caption {
+  padding: 16px 18px;
+  background: #FFFFFF;
+  color: var(--ink);
+  font-weight: 750;
+  text-align: left;
 }
 
 table {
@@ -592,5 +617,11 @@ td a {
     align-items: flex-start;
     flex-direction: column;
     gap: 8px;
+  }
+}
+@media (max-width: 390px) {
+  /* DEĞİŞİKLİK 2: 390 px ve altında çalışma kartları tek sütuna geçti. */
+  .work-grid {
+    grid-template-columns: 1fr;
   }
 }
