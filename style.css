@@ -6,6 +6,18 @@
   --white: #ffffff;
   --plum: #30213f;
   --purple: #593083;
+  --button-primary-bg: #593083;
+  --button-primary-text: #ffffff;
+  --header-bg: rgba(255, 249, 245, 0.94);
+  --eyebrow: #c04473;
+  --hero-eyebrow: #8F234E;
+  --hero-eyebrow-bg: #ffe7f0;
+  --art-backdrop: #f8e7f0;
+  --peach: #ffe8db;
+  --table-head: #f3edf7;
+  --contact-bg: #f0e5f8;
+  --input-border: #9b8ba5;
+  --placeholder: #756b7d;
   --pink: #f6b5cf;
   --coral: #f27867;
   --yellow: #ffd36f;
@@ -29,6 +41,30 @@ body {
   color: var(--ink);
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   line-height: 1.65;
+}
+
+body.dark-theme {
+  color-scheme: dark;
+  --ink: #F5EEF8;
+  --muted: #D5C9DC;
+  --paper: #211928;
+  --white: #2F2437;
+  --plum: #150E1C;
+  --purple: #D7B4F7;
+  --button-primary-bg: #E3C4FF;
+  --button-primary-text: #23172D;
+  --header-bg: rgba(33, 25, 40, 0.96);
+  --eyebrow: #F4BDD2;
+  --hero-eyebrow: #FFF2F7;
+  --hero-eyebrow-bg: #5B2A42;
+  --art-backdrop: #3A2A46;
+  --peach: #4C322A;
+  --table-head: #3F3048;
+  --contact-bg: #3A2A46;
+  --line: #6B5B73;
+  --input-border: #A996B4;
+  --placeholder: #D2C5D8;
+  --shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
 }
 
 a {
@@ -66,7 +102,7 @@ textarea {
   position: relative;
   z-index: 1;
   border-bottom: 1px solid rgba(72, 47, 84, 0.08);
-  background: rgba(255, 249, 245, 0.94);
+  background: var(--header-bg);
 }
 
 .header-inner,
@@ -89,6 +125,22 @@ textarea {
   font-weight: 850;
   letter-spacing: -0.08em;
   text-decoration: none;
+}
+
+.theme-toggle {
+  min-height: 44px;
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid var(--purple);
+  outline-offset: 3px;
 }
 
 /* DEĞİŞİKLİK 6: Logo tek renkli bırakıldı. */
@@ -130,7 +182,7 @@ nav a:hover {
 
 .eyebrow {
   margin: 0 0 12px;
-  color: #c04473;
+  color: var(--eyebrow);
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.13em;
@@ -139,13 +191,13 @@ nav a:hover {
 
 .hero .eyebrow {
   /* DEĞİŞİKLİK 1: Hero rozeti kontrastı 4,16:1’den 7,12:1’e yükseltildi. */
-  color: #8F234E;
+  color: var(--hero-eyebrow);
   display: inline-flex;
   align-items: center;
   gap: 8px;
   padding: 7px 12px;
   border-radius: 999px;
-  background: #ffe7f0;
+  background: var(--hero-eyebrow-bg);
 }
 
 .hero h1 {
@@ -190,12 +242,12 @@ nav a:hover {
 }
 
 .button-primary {
-  background: var(--purple);
-  color: var(--white);
+  background: var(--button-primary-bg);
+  color: var(--button-primary-text);
 }
 
 .button-quiet {
-  border-color: #d9cce3;
+  border-color: var(--line);
   color: var(--ink);
 }
 
@@ -205,7 +257,7 @@ nav a:hover {
   justify-self: center;
   padding: 20px;
   border-radius: 43% 57% 48% 52% / 49% 45% 55% 51%;
-  background: #f8e7f0;
+  background: var(--art-backdrop);
   isolation: isolate;
 }
 
@@ -335,7 +387,7 @@ nav a:hover {
 }
 
 .card-peach {
-  background: #ffe8db;
+  background: var(--peach);
 }
 
 .card-mint {
@@ -375,7 +427,7 @@ nav a:hover {
 /* DEĞİŞİKLİK 5: Tablo açıklaması tabloyu görünür biçimde tanımlar. */
 caption {
   padding: 16px 18px;
-  background: #FFFFFF;
+  background: var(--white);
   color: var(--ink);
   font-weight: 750;
   text-align: left;
@@ -395,7 +447,7 @@ td {
 }
 
 th {
-  background: #f3edf7;
+  background: var(--table-head);
   color: var(--ink);
   font-size: 0.88rem;
 }
@@ -432,7 +484,7 @@ td a {
   margin-bottom: 45px;
   padding: clamp(28px, 5vw, 52px);
   border-radius: 30px;
-  background: #f0e5f8;
+  background: var(--contact-bg);
 }
 
 .contact-copy > p:last-child {
@@ -462,7 +514,7 @@ td a {
   width: 100%;
   min-height: 48px;
   padding: 12px 14px;
-  border: 1px solid #9b8ba5;
+  border: 1px solid var(--input-border);
   border-radius: 12px;
   background: var(--white);
   color: var(--ink);
@@ -475,7 +527,7 @@ td a {
 
 .field-group input::placeholder,
 .field-group textarea::placeholder {
-  color: #756b7d;
+  color: var(--placeholder);
 }
 
 .field-wide,
