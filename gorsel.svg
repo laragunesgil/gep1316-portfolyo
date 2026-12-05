@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" role="img" aria-labelledby="title desc">
+  <title id="title">Kitap ve konuşma balonları</title>
+  <desc id="desc">Sosyoloji ve öğrenmeyi anlatan açık kitap, renkli konuşma balonları ve yıldızlar.</desc>
+  <rect width="560" height="430" rx="34" fill="#F8E7F0"/>
+  <circle cx="450" cy="89" r="42" fill="#FFD36F"/>
+  <circle cx="105" cy="321" r="27" fill="#F27867"/>
+  <path d="M65 130c0-25 20-45 45-45h129c25 0 45 20 45 45v62c0 25-20 45-45 45h-73l-46 38v-38c-31-4-55-30-55-62z" fill="#6E3B91"/>
+  <path d="M99 132h116M99 161h90" stroke="#FFF9F5" stroke-width="12" stroke-linecap="round"/>
+  <path d="M298 107c0-22 18-40 40-40h111c22 0 40 18 40 40v55c0 22-18 40-40 40h-35l-37 30v-30h-39c-22 0-40-18-40-40z" fill="#F27867"/>
+  <circle cx="366" cy="135" r="7" fill="#FFF9F5"/>
+  <circle cx="398" cy="135" r="7" fill="#FFF9F5"/>
+  <circle cx="430" cy="135" r="7" fill="#FFF9F5"/>
+  <path d="M114 278c44-25 91-25 135 0v92c-44-25-91-25-135 0z" fill="#FFFFFF" stroke="#30213F" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M249 278c44-25 91-25 135 0v92c-44-25-91-25-135 0z" fill="#FFFFFF" stroke="#30213F" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M249 278v95" stroke="#30213F" stroke-width="7" stroke-linecap="round"/>
+  <path d="M139 304c26-12 55-14 83-5M139 331c26-12 55-14 83-5M275 299c28-9 56-7 83 5M275 326c28-9 56-7 83 5" fill="none" stroke="#5A3582" stroke-width="7" stroke-linecap="round"/>
+  <path d="m285 42 7 16 17 2-13 11 4 17-15-9-15 9 4-17-13-11 17-2z" fill="#F27867"/>
+  <path d="m475 282 6 14 15 2-11 10 3 15-13-8-13 8 3-15-11-10 15-2z" fill="#6E3B91"/>
+</svg>
