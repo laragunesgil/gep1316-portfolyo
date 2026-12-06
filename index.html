@@ -141,7 +141,7 @@
         <h2 id="contact-title">İletişim</h2>
         <p>Bu bölüm, iletişim formunun sayfada nasıl görüneceğini göstermek için hazırlandı.</p>
       </div>
-      <form id="contact-form" class="contact-form" action="#iletisim" method="get" onsubmit="event.preventDefault();">
+      <form class="contact-form" action="#iletisim" method="get" onsubmit="event.preventDefault();">
         <div class="field-group">
           <label for="name">Ad</label>
           <input id="name" name="name" type="text" autocomplete="name" placeholder="Adınız" required>
@@ -155,7 +155,7 @@
           <textarea id="message" name="message" rows="4" placeholder="Mesajınızı yazın" required></textarea>
         </div>
         <button class="button button-primary submit-button" type="submit">Mesajı gönder <span aria-hidden="true">↗</span></button>
-        <p class="form-note" id="form-status" <p class="form-note" id="form-status" aria-live="polite"> >Bu form yalnızca tasarım örneğidir; mesaj göndermez.</p>
+        <p class="form-note" id="form-note">Bu form yalnızca tasarım örneğidir; mesaj göndermez.</p>
       </form>
     </section>
   </main>
